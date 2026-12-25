@@ -18,7 +18,9 @@
 
 		const background = getComputedStyle(root).getPropertyValue('--background').trim()
 		if (background) {
-			document.querySelector('meta[name="theme-color"]')?.setAttribute('content', `hsl(${background})`)
+			document
+				.querySelector('meta[name="theme-color"]')
+				?.setAttribute('content', `hsl(${background})`)
 		}
 	}
 
